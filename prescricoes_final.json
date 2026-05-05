@@ -1,0 +1,100 @@
+[
+    {
+        "id": 1,
+        "nome": "Xavier",
+        "receita": [
+            "Furosemida",
+            "Metronidazol",
+            "Analgésicos Narcóticos"
+        ]
+    },
+    {
+        "id": 2,
+        "nome": "Tobias",
+        "receita": [
+            "Ácido Acetilsalicílico",
+            "Hidrato de Cloral",
+            "Naproxeno"
+        ]
+    },
+    {
+        "id": 3,
+        "nome": "Paulo",
+        "receita": [
+            "Naproxeno",
+            "Tiroxina",
+            "Antiácidos",
+            "Indometacina",
+            "Dicloralfenazona"
+        ]
+    },
+    {
+        "id": 4,
+        "nome": "Xavier",
+        "receita": [
+            "Furosemida",
+            "Digoxina",
+            "Indometacina",
+            "Fenfluramina"
+        ]
+    },
+    {
+        "id": 5,
+        "nome": "Paulo",
+        "receita": [
+            "Fenfluramina",
+            "Contraceptivos Orais",
+            "Anticolinérgicos",
+            "Metronidazol"
+        ]
+    },
+    {
+        "id": 6,
+        "nome": "Xavier",
+        "receita": [
+            "Tetraciclinas",
+            "Anti-histamínicos"
+        ]
+    },
+    {
+        "id": 7,
+        "nome": "Xavier",
+        "receita": [
+            "Isoniazida",
+            "Indometacina",
+            "Quinidina",
+            "Tetraciclinas",
+            "Naproxeno"
+        ]
+    },
+    {
+        "id": 8,
+        "nome": "Manel",
+        "receita": [
+            "Metildopa",
+            "Corticosteróides",
+            "Antiácidos",
+            "Quinidina"
+        ]
+    },
+    {
+        "id": 9,
+        "nome": "Tobias",
+        "receita": [
+            "Griseofulvina",
+            "Quinidina",
+            "Fenilbutazona",
+            "Isoniazida"
+        ]
+    },
+    {
+        "id": 10,
+        "nome": "Paulo",
+        "receita": [
+            "Insulinas",
+            "Cloranfenicol",
+            "Anfetaminas",
+            "Quinidina"
+        ]
+    }
+]
